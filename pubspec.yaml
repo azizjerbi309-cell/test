@@ -1,0 +1,61 @@
+# ═══════════════════════════════════════════════════════════════════════
+# FICHIER : pubspec.yaml
+# RÔLE    : Fichier de configuration du projet Flutter
+# ═══════════════════════════════════════════════════════════════════════
+
+name: agri_tn_smart
+description: "Application agricole intelligente pour la Tunisie — Agri TN Smart"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── INTERFACE ET DESIGN ─────────────────────────────────────────────
+  cupertino_icons: ^1.0.8
+  google_fonts: ^8.0.2
+  flutter_animate: ^4.5.2
+
+  # ── RÉSEAU ET API ────────────────────────────────────────────────────
+  http: ^1.6.0
+  dio: ^5.9.2
+
+  # ── STOCKAGE LOCAL ───────────────────────────────────────────────────
+  shared_preferences: ^2.5.4
+  flutter_secure_storage: ^10.0.0
+
+  # ── MÉDIAS ET FICHIERS ───────────────────────────────────────────────
+  image_picker: ^1.2.1
+
+  # ── MÉTÉO ─────────────────────────────────────────────────────────────
+  weather: ^3.2.1
+
+  # ── GRAPHIQUES ET VISUALISATION ──────────────────────────────────────
+  fl_chart: ^1.1.1
+
+  # ── CARTE INTERACTIVE ────────────────────────────────────────────────
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+
+  # ── GESTION D'ÉTAT ────────────────────────────────────────────────────
+  provider: ^6.1.5+1
+
+  # ── GÉNÉRATION PDF ────────────────────────────────────────────────────
+  pdf: ^3.10.8
+  printing: ^5.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+# ── CONFIGURATION FLUTTER ─────────────────────────────────────────────
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
